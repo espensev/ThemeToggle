@@ -153,7 +153,8 @@ USER (one-time setup)                      GITHUB ACTIONS (every tagged release)
                                              │
                                              ├─ MATERIALIZE CERT
                                              │   ├─ Decode base64 → PFX file in runner temp
-                                             │   └─ Set PFX_PATH + PASSWORD in env
+                                             │   ├─ Set THEMETOGGLE_SIGN_PFX_PATH in env
+                                             │   └─ Set THEMETOGGLE_SIGN_PFX_PASSWORD in env
                                              │
                                              ├─ BUILD + SIGN
                                              │   ├─ build-and-publish.ps1 -NoInstaller

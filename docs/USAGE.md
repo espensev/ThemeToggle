@@ -21,9 +21,12 @@ Alternatively, install the published package with `winget install
 SevIQ.ThemeToggle`. WinGet availability can lag behind a release while its
 manifest is reviewed.
 
-Shortcut and other GUI launches are silent by default. Console launches print
-status unless `/quiet` is supplied. `/light`, `/dark` and the default toggle
-change the current user's Windows theme; `/?` displays help.
+Launches are silent with no GUI dialogs. ThemeToggle attaches to a parent
+console only for `/passthru`, `/?`, `/help`, or `/h`; for other runs, status
+output is written only when stdout is captured or redirected and `/quiet` is
+not supplied.
+`/light`, `/dark` and the default toggle change the current user's Windows
+theme; `/?` displays help.
 
 ## Options
 
