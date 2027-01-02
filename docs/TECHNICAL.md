@@ -15,8 +15,8 @@ Measured on the test system (Windows 11, busy desktop with ~30 top-level app win
 2. Read current theme from registry
 3. Write new theme values
 4. Flush registry (unless `/noflush`)
-5. Broadcast theme change (async)
-6. Optional stubborn-app kick (`/kick=...`)
+5. Optional stubborn-app kick (`/kick=...`), before the broadcast (see Performance above)
+6. Broadcast theme change (async)
 
 ## CLI reference
 
@@ -25,8 +25,10 @@ Measured on the test system (Windows 11, busy desktop with ~30 top-level app win
 | `/toggle` | Toggle theme (default) |
 | `/light`, `/dark` | Force a specific theme |
 | `/quiet` | Suppress console output |
+| `/passthru` | Print detailed status and per-stage timings |
 | `/exitcode` | Return status as exit code |
 | `/kick=all\|core\|none` | Control stubborn-app notifications |
+| `/nokick` | Alias for `/kick=none` |
 | `/noflush` | Skip registry flush |
 | `/?`, `/help` | Show usage |
 

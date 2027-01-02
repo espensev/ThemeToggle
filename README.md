@@ -7,7 +7,8 @@
 
 A fast, lightweight Windows utility for switching between Light and Dark modes
 from the command line, shortcuts, or scheduled tasks. A switch completes in
-roughly 30-45 ms end-to-end on the test system's busy desktop, dominated by
+tens of milliseconds on the test system's busy desktop (the
+[technical reference](docs/TECHNICAL.md) gives the measured breakdown), dominated by
 the global theme broadcast to all windows.
 
 ## Quick Start
@@ -102,6 +103,7 @@ All options also accept `-` or `--` prefixes.
 - [Release guide](docs/RELEASE.md) — release pipeline and WinGet
 - [Technical reference](docs/TECHNICAL.md) — architecture and registry behavior
 - [Release notes](docs/RELEASE_NOTES.md) — detailed technical changes
+- [Documentation index](docs/README.md) — every page under `docs/`
 
 ## License
 
