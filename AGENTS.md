@@ -59,5 +59,5 @@ Optional performance check:
 ## Security & Configuration Tips
 
 - Theme state changes are done via HKCU registry writes (see `docs/TECHNICAL.md`); avoid expanding scope beyond that without a strong reason.
-- Release signing is optional and driven by environment variables (see `tools/release/build-and-publish.ps1` and `tools/signing/`).
+- Release signing is required for tagged CI releases (driven by repository secrets) and optional locally via environment variables (see `tools/release/build-and-publish.ps1` and `tools/signing/`).
 

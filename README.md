@@ -20,9 +20,10 @@ ThemeToggle.exe /dark     # Force dark mode
 ThemeToggle.exe /quiet    # Silent (for automation)
 ```
 
-GUI launches (shortcuts, Task Scheduler, double-click) are silent by default;
-the theme change is the only visible feedback. Console runs print a short
-status line unless `/quiet` is used.
+Launches are silent with no GUI dialogs; the theme change is the only visible
+feedback. ThemeToggle attaches to a parent console only for `/passthru`,
+`/?`, `/help`, or `/h`; for other runs, status output appears only when
+stdout is captured or redirected and `/quiet` is not used.
 
 ## Installation
 
@@ -80,11 +81,13 @@ dist\launchers\ThemeToggle.ps1 -Dark     # Force dark
 | `/kick=none` | Do not kick stubborn apps |
 | `/nokick` | Alias for `/kick=none` |
 | `/noflush` | Skip registry flush (best-effort) |
-| `/?` or `/help` | Show usage |
+| `/?`, `/help`, or `/h` | Show usage |
 
 All options also accept `-` or `--` prefixes.
 
 ## Exit Codes
+
+These codes apply when `/exitcode` is supplied (otherwise returns `0` on success or `1` on error).
 
 | Code | Meaning |
 |------|---------|
@@ -101,9 +104,11 @@ All options also accept `-` or `--` prefixes.
 
 - [Development guide](docs/DEVELOPMENT.md) — build, tooling, and benchmarking
 - [Release guide](docs/RELEASE.md) — release pipeline and WinGet
+- [Signing configuration](tools/signing/README.md) — local and CI release signing
 - [Technical reference](docs/TECHNICAL.md) — architecture and registry behavior
 - [Release notes](docs/RELEASE_NOTES.md) — detailed technical changes
 - [Documentation index](docs/README.md) — every page under `docs/`
+- [Artifact Signing pilot lane review (2026-07-30)](docs/reviews/review-2026-07-30-artifact-signing-lane.md) — release policy and workflow review record
 
 ## License
 
